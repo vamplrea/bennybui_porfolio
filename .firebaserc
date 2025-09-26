@@ -1,0 +1,14 @@
+{
+  "targets": {
+    "benpotfolio": {
+      "hosting": {
+        "resume-porfolio": [
+          "benpotfolio"
+        ]
+      }
+    }
+  },
+  "projects": {
+    "default": "benpotfolio"
+  }
+}
